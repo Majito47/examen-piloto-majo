@@ -1,7 +1,7 @@
 # Presentación en Gamma
 
 - **Enlace público de Gamma:**
-
+https://gamma.app/docs/Ingreso-a-primer-ano-acompanar-para-no-perder-estudiantes-uvsj9csproutmbn
 ## Estructura obligatoria (5 láminas)
 1. Portada (tema, nombre, carrera)
 2. Contexto del caso y pregunta del módulo
